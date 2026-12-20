@@ -1,0 +1,22 @@
+# Optional heavy AI / ML backends (install only what you need on MacBook Air M2)
+
+# Speech-to-text (choose one; mlx-whisper is recommended on Apple Silicon M2)
+# mlx-whisper>=0.4.0
+# faster-whisper>=1.0.3
+
+# Vector database (RAG has a fast built-in BM25/TF-IDF fallback if omitted)
+# chromadb>=0.5.5
+
+# Document parsing
+# pypdf>=5.0.0
+
+# Neural Voice Activity Detection (built-in RMS energy VAD works without torch)
+# torch>=2.4.0
+# torchaudio>=2.4.0
+
+# Local TTS (macOS `say` works out of the box without installing Piper)
+# piper-tts>=1.2.0
+
+# Testing
+# pytest>=8.3.0
+# pytest-asyncio>=0.24.0

@@ -1,0 +1,30 @@
+# Python / virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Secrets & local configuration
+.env
+*.pem
+*.key
+
+# Local runtime data & databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated local assets & model weights
+assets/avatar/default_portrait.png
+assets/avatar/portrait.png
+assets/voice/*.onnx
+assets/voice/*.onnx.json
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
